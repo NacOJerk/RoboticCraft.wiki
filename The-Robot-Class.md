@@ -4,7 +4,7 @@ Create a class - name it in this format: "RobotNAME" - for this tutorial I will 
 
 After making it's super class RobotBasic, create the required constructor:
 ```
-```public RobotTutorial(Location loc, UUID owner){
+public RobotTutorial(Location loc, UUID owner){
 super(loc, owner);
 }
 ```
