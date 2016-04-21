@@ -4,3 +4,7 @@ In the next few pages, I will explain from the beginning how to create a Robot c
 
 ***
 Please note that this guide is made for developers with expirence with both JAVA and the spigot library.
+
+***
+
+Before starting this guide, create a new plugin, import the spigot library and the RoboticCraft latest version into your build path.
